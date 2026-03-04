@@ -1,0 +1,27 @@
+2026-02-27 10:32:09.810 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-27 10:32:09.860 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-27 10:32:09.995 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-27 10:32:09.997 +01:00 [INF] Hosting environment: Development
+2026-02-27 10:32:09.998 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-27 10:32:53.970 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger - null null
+2026-02-27 10:32:54.103 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger - 301 null null 144.7998ms
+2026-02-27 10:32:54.113 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.html - null null
+2026-02-27 10:32:54.237 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.html - 200 null text/html;charset=utf-8 124.0047ms
+2026-02-27 10:32:54.275 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui.css - null null
+2026-02-27 10:32:54.278 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui-bundle.js - null null
+2026-02-27 10:32:54.277 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.css - null null
+2026-02-27 10:32:54.281 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui-standalone-preset.js - null null
+2026-02-27 10:32:54.290 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.js - null null
+2026-02-27 10:32:54.291 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-27 10:32:54.366 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/_vs/browserLink - null null
+2026-02-27 10:32:54.408 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.css - 200 152 text/css 131.2439ms
+2026-02-27 10:32:54.435 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.js - 200 null application/javascript;charset=utf-8 144.3349ms
+2026-02-27 10:32:54.451 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui-standalone-preset.js - 200 77848 text/javascript 172.8985ms
+2026-02-27 10:32:54.454 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui-bundle.js - 200 424871 text/javascript 176.4076ms
+2026-02-27 10:32:54.448 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui.css - 200 26248 text/css 173.6227ms
+2026-02-27 10:32:54.501 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 209.8793ms
+2026-02-27 10:32:54.600 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/_vs/browserLink - 200 null text/javascript; charset=UTF-8 233.5962ms
+2026-02-27 10:32:55.494 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/v1/swagger.json - null null
+2026-02-27 10:32:55.519 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/favicon-32x32.png - null null
+2026-02-27 10:32:55.521 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.3437ms
+2026-02-27 10:32:55.539 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/favicon-32x32.png - 200 628 image/png 19.9511ms

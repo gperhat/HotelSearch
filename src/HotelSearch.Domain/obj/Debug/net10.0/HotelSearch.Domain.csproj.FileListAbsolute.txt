@@ -1,0 +1,11 @@
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\bin\Debug\net10.0\HotelSearch.Domain.deps.json
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\bin\Debug\net10.0\HotelSearch.Domain.dll
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\bin\Debug\net10.0\HotelSearch.Domain.pdb
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\HotelSearch.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\HotelSearch.Domain.AssemblyInfoInputs.cache
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\HotelSearch.Domain.AssemblyInfo.cs
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\HotelSearch.Domain.csproj.CoreCompileInputs.cache
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\HotelSearch.Domain.dll
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\refint\HotelSearch.Domain.dll
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\HotelSearch.Domain.pdb
+C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Domain\obj\Debug\net10.0\ref\HotelSearch.Domain.dll

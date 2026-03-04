@@ -1,0 +1,103 @@
+2026-02-18 09:10:13.347 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:10:13.393 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:10:13.483 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:10:13.484 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:10:13.485 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:10:53.560 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:10:53.595 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:10:53.659 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:10:53.660 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:10:53.662 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:11:04.468 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:11:04.527 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:11:04.629 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:11:04.630 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:11:04.631 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:12:18.722 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:12:18.758 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:12:18.810 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:12:18.813 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:12:18.815 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:13:49.354 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:13:49.520 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:13:49.523 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:13:49.526 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:15:56.409 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:15:56.449 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:15:56.536 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:15:56.538 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:15:56.539 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:25:57.874 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:25:58.094 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:25:58.278 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:25:58.280 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:25:58.282 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:26:21.498 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger - null null
+2026-02-18 09:26:21.602 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger - 301 null null 110.8551ms
+2026-02-18 09:26:21.611 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.html - null null
+2026-02-18 09:26:21.704 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.html - 200 null text/html;charset=utf-8 92.8294ms
+2026-02-18 09:26:21.730 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui.css - null null
+2026-02-18 09:26:21.731 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui-standalone-preset.js - null null
+2026-02-18 09:26:21.731 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.css - null null
+2026-02-18 09:26:21.731 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui-bundle.js - null null
+2026-02-18 09:26:21.731 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.js - null null
+2026-02-18 09:26:21.731 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-18 09:26:21.753 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.js - 200 null application/javascript;charset=utf-8 22.8287ms
+2026-02-18 09:26:21.785 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.css - 200 152 text/css 54.5368ms
+2026-02-18 09:26:21.794 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/_vs/browserLink - null null
+2026-02-18 09:26:21.813 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui.css - 200 26248 text/css 82.6481ms
+2026-02-18 09:26:21.819 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 88.2769ms
+2026-02-18 09:26:21.815 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui-standalone-preset.js - 200 77848 text/javascript 84.4998ms
+2026-02-18 09:26:21.853 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui-bundle.js - 200 424871 text/javascript 122.7182ms
+2026-02-18 09:26:21.921 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/_vs/browserLink - 200 null text/javascript; charset=UTF-8 126.5404ms
+2026-02-18 09:26:22.392 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/v1/swagger.json - null null
+2026-02-18 09:26:22.393 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/favicon-32x32.png - null null
+2026-02-18 09:26:22.410 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/favicon-32x32.png - 200 628 image/png 17.0257ms
+2026-02-18 09:26:22.415 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.4172ms
+2026-02-18 09:31:34.433 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/api/Search?Latitude=45.123&Longitude=13.987&Page=1&PageSize=10 - null null
+2026-02-18 09:31:34.454 +01:00 [INF] Incoming request: GET /api/Search from ::1
+2026-02-18 09:31:34.470 +01:00 [INF] Executing endpoint 'HotelSearch.Api.Controllers.SearchController.Search (HotelSearch.Api)'
+2026-02-18 09:31:34.523 +01:00 [INF] Route matched with {action = "Search", controller = "Search"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(HotelSearch.Api.Validators.SearchQuery) on controller HotelSearch.Api.Controllers.SearchController (HotelSearch.Api).
+2026-02-18 09:31:34.530 +01:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-02-18 09:31:51.046 +01:00 [INF] Executing OkObjectResult, writing value of type 'PagedResult`1[[HotelSearchResultDto, HotelSearch.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-18 09:31:51.085 +01:00 [INF] Executed action HotelSearch.Api.Controllers.SearchController.Search (HotelSearch.Api) in 16555.7302ms
+2026-02-18 09:31:51.092 +01:00 [INF] Executed endpoint 'HotelSearch.Api.Controllers.SearchController.Search (HotelSearch.Api)'
+2026-02-18 09:31:51.099 +01:00 [INF] Completed GET /api/Search with 200 in 16629.9429 ms
+2026-02-18 09:31:51.125 +01:00 [INF] Response Body: {"items":[],"totalCount":0,"totalPages":0,"page":1,"pageSize":10}
+2026-02-18 09:31:51.130 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/api/Search?Latitude=45.123&Longitude=13.987&Page=1&PageSize=10 - 200 null application/json; charset=utf-8 16697.8301ms
+2026-02-18 09:50:13.668 +01:00 [INF] Now listening on: https://localhost:7143
+2026-02-18 09:50:13.720 +01:00 [INF] Now listening on: http://localhost:5159
+2026-02-18 09:50:13.841 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-18 09:50:13.843 +01:00 [INF] Hosting environment: Development
+2026-02-18 09:50:13.845 +01:00 [INF] Content root path: C:\Users\goran\Downloads\Test zadatak\New folder\HotelSearch\src\HotelSearch.Api
+2026-02-18 09:50:15.052 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.html - null null
+2026-02-18 09:50:15.204 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.html - 304 null null 157.6668ms
+2026-02-18 09:50:15.253 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui.css - null null
+2026-02-18 09:50:15.253 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.css - null null
+2026-02-18 09:50:15.253 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui-bundle.js - null null
+2026-02-18 09:50:15.255 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/swagger-ui-standalone-preset.js - null null
+2026-02-18 09:50:15.260 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-18 09:50:15.263 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/index.js - null null
+2026-02-18 09:50:15.331 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui.css - 304 null null 78.5444ms
+2026-02-18 09:50:15.331 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.css - 304 null null 78.5446ms
+2026-02-18 09:50:15.331 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui-bundle.js - 304 null null 78.2849ms
+2026-02-18 09:50:15.331 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/swagger-ui-standalone-preset.js - 304 null null 77.2825ms
+2026-02-18 09:50:15.325 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/_vs/browserLink - null null
+2026-02-18 09:50:15.372 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/index.js - 304 null null 109.0729ms
+2026-02-18 09:50:15.400 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 140.7104ms
+2026-02-18 09:50:15.432 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/_vs/browserLink - 200 null text/javascript; charset=UTF-8 107.8927ms
+2026-02-18 09:50:15.708 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/v1/swagger.json - null null
+2026-02-18 09:50:15.718 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/swagger/favicon-32x32.png - null null
+2026-02-18 09:50:15.725 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/favicon-32x32.png - 304 null null 7.0596ms
+2026-02-18 09:50:15.737 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.253ms
+2026-02-18 09:51:52.772 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7143/api/Search?Latitude=45.123&Longitude=13.987&Page=1&PageSize=10 - null null
+2026-02-18 09:51:52.794 +01:00 [INF] Incoming request: GET /api/Search from ::1
+2026-02-18 09:51:52.812 +01:00 [INF] Executing endpoint 'HotelSearch.Api.Controllers.SearchController.Search (HotelSearch.Api)'
+2026-02-18 09:51:52.841 +01:00 [INF] Route matched with {action = "Search", controller = "Search"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(HotelSearch.Api.Validators.SearchQuery) on controller HotelSearch.Api.Controllers.SearchController (HotelSearch.Api).
+2026-02-18 09:51:52.860 +01:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-02-18 09:52:07.415 +01:00 [INF] Executing OkObjectResult, writing value of type 'PagedResult`1[[HotelSearchResultDto, HotelSearch.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-18 09:52:07.444 +01:00 [INF] Executed action HotelSearch.Api.Controllers.SearchController.Search (HotelSearch.Api) in 14585.1088ms
+2026-02-18 09:52:07.453 +01:00 [INF] Executed endpoint 'HotelSearch.Api.Controllers.SearchController.Search (HotelSearch.Api)'
+2026-02-18 09:52:07.460 +01:00 [INF] Completed GET /api/Search with 200 in 14648.7235 ms
+2026-02-18 09:52:07.483 +01:00 [INF] Response Body: {"items":[{"id":"b06a03a1-cac3-4804-8b51-dcf35ffbd5a6","name":"Valamar Parentino Hotel","price":150,"distanceInKm":32.83},{"id":"45463290-ece1-4023-bb25-26bba967c3fc","name":"Amadria Park Hotel Jure \u0160ibenik","price":160,"distanceInKm":219.09},{"id":"d9d0a2ce-4f8d-4e43-ad38-bc60820d5675","name":"Falkensteiner Hotel Borik Zadar","price":170,"distanceInKm":147.01},{"id":"b64a9217-c5fb-4e92-8421-e661d7948f93","name":"Park Plaza Histria Pula","price":180,"distanceInKm":32.63},{"id":"c96d3381-9a6b-46bb-b453-2077382144a1","name":"Hotel Ambasador Opatija","price":190,"distanceInKm":34.44},{"id":"1df79a8f-ab4c-4360-bd30-342245e9b342","name":"Esplanade Zagreb Hotel","price":200,"distanceInKm":172.89},{"id":"a18d785e-ba12-4f6c-b903-30ec2234b9e4","name":"Hotel Lone Rovinj","price":220,"distanceInKm":27.65},{"id":"97d0d6aa-2eb7-479a-90ac-c743a85e0688","name":"Le M\u00E9ridien Lav Split","price":230,"distanceInKm":271.85},{"id":"4d2cd091-3973-443f-b04a-4ad84cacb191","name":"Hotel Bellevue Mali Lo\u0161inj","price":240,"distanceInKm":75.19},{"id":"d4e2a966-72a5-4bbf-9fc7-99be361c46d6","name":"Hotel Dubrovnik Palace","price":250,"distanceInKm":427.32}],"totalCount":10,"totalPages":1,"page":1,"pageSize":10}
+2026-02-18 09:52:07.495 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7143/api/Search?Latitude=45.123&Longitude=13.987&Page=1&PageSize=10 - 200 null application/json; charset=utf-8 14723.0144ms
